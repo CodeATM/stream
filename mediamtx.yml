@@ -1,0 +1,61 @@
+###############################################
+# MediaMTX Configuration for ULTAPLAY
+# High-Performance HLS with 20-min DVR
+###############################################
+
+# General settings
+logLevel: info
+readTimeout: 10s
+writeTimeout: 10s
+readBufferCount: 1024
+
+###############################################
+# API
+api: no
+
+###############################################
+# Metrics
+metrics: no
+
+###############################################
+# RTSP (Disabled)
+rtsp: no
+
+###############################################
+# RTMP (Enabled for Ingest)
+rtmp: yes
+rtmpAddress: :1935
+rtmpEncryption: no
+
+###############################################
+# HLS (Enabled for Playback)
+hls: yes
+hlsAddress: :8888
+hlsAllowOrigin: "*"
+hlsVariant: fmp4
+hlsSegmentCount: 600
+hlsSegmentDuration: 2s
+hlsPartDuration: 200ms
+hlsDirectory: ./hls_temp # Relative path for cross-platform compatibility
+
+###############################################
+# WebRTC (Disabled)
+webrtc: no
+
+###############################################
+# SRT (Enabled for Ingest)
+srt: yes
+srtAddress: :8890
+
+###############################################
+# Paths
+paths:
+  mystream:
+    # Settings for the 'mystream' path
+    source: publisher
+    # Only allow publishers from localhost for security if needed
+    # publishIps: [127.0.0.1, ::1]
+  
+  all:
+    # Default settings for all other paths
+    source: publisher

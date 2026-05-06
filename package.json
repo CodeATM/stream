@@ -1,0 +1,21 @@
+{
+  "name": "ultaplay-root",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix stream-platform",
+    "build": "npm run build --prefix stream-platform",
+    "preview": "npm run preview --prefix stream-platform"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "hls.js": "^1.6.16",
+    "lucide-react": "^1.14.0",
+    "socket.io-client": "^4.8.3",
+    "tailwind-merge": "^3.5.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.5.0",
+    "postcss": "^8.5.14",
+    "tailwindcss": "^4.2.4"
+  }
+}
